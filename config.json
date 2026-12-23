@@ -1,0 +1,8 @@
+{
+  "stg": "warehouse/stg",
+  "dwh": "warehouse/dwh",
+  "ref": "warehouse/ref",
+  "mart": "warehouse/mart",
+  "fx_url": "https://api.frankfurter.dev/v2/rates",
+  "run_date": "2026-10-25"
+}
