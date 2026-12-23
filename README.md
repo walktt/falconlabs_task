@@ -1,4 +1,4 @@
-# Ad network pipeline: current state
+# AD pipeline
 
 PySpark, parquet; `05_ml_mart` needs the `holidays` package and internet access. Run notebooks in order: `02_staging` -> `03_dimensions` -> `04_facts` -> `05_ml_mart`.
 Every step is idempotent: re-running a day gives the same result. Paths: `dataset/` (input), `warehouse/stg`, `warehouse/dwh`.
